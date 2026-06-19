@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Gestión Coca-Cola</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sistema de Gestión Coca-Cola</h1>
+
+<!-- ================= PRODUCTOS ================= -->
+
+<hr>
+<h2>PRODUCTOS</h2>
+
+<h3>Crear Producto</h3>
+<input type="text" id="nombreProducto" placeholder="Nombre">
+<input type="text" id="categoriaProducto" placeholder="Categoría">
+<input type="text" id="descripcionProducto" placeholder="Descripción">
+<input type="number" id="precioProducto" placeholder="Precio">
+<input type="number" id="stockProducto" placeholder="Stock">
+<button onclick="crearProducto()">Crear</button>
+
+<h3>Buscar Producto</h3>
+<input type="number" id="buscarProductoId" placeholder="ID">
+<button onclick="buscarProducto()">Buscar</button>
+<pre id="resultadoProducto"></pre>
+
+<h3>Actualizar Producto</h3>
+<input type="number" id="updProductoId" placeholder="ID">
+<input type="text" id="updNombreProducto" placeholder="Nombre">
+<input type="text" id="updCategoriaProducto" placeholder="Categoría">
+<input type="text" id="updDescripcionProducto" placeholder="Descripción">
+<input type="number" id="updPrecioProducto" placeholder="Precio">
+<input type="number" id="updStockProducto" placeholder="Stock">
+<button onclick="actualizarProducto()">Actualizar</button>
+
+<h3>Eliminar Producto</h3>
+<input type="number" id="eliminarProductoId" placeholder="ID">
+<button onclick="eliminarProducto()">Eliminar</button>
+
+<h3>Lista de Productos</h3>
+<button onclick="cargarProductos()">Cargar Productos</button>
+
+<table id="tabla-productos">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Categoría</th>
+        <th>Descripción</th>
+        <th>Precio</th>
+        <th>Stock</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<!-- ================= CLIENTES ================= -->
+
+<hr>
+<h2>CLIENTES</h2>
+
+<h3>Crear Cliente</h3>
+<input type="text" id="nombreCliente" placeholder="Nombre">
+<input type="text" id="telefonoCliente" placeholder="Teléfono">
+<input type="email" id="correoCliente" placeholder="Correo">
+<button onclick="crearCliente()">Crear</button>
+
+<h3>Buscar Cliente</h3>
+<input type="number" id="buscarClienteId" placeholder="ID">
+<button onclick="buscarCliente()">Buscar</button>
+<pre id="resultadoCliente"></pre>
+
+<h3>Actualizar Cliente</h3>
+<input type="number" id="updClienteId" placeholder="ID">
+<input type="text" id="updNombreCliente" placeholder="Nombre">
+<input type="text" id="updTelefonoCliente" placeholder="Teléfono">
+<input type="email" id="updCorreoCliente" placeholder="Correo">
+<button onclick="actualizarCliente()">Actualizar</button>
+
+<h3>Eliminar Cliente</h3>
+<input type="number" id="eliminarClienteId" placeholder="ID">
+<button onclick="eliminarCliente()">Eliminar</button>
+
+<h3>Lista de Clientes</h3>
+<button onclick="cargarClientes()">Cargar Clientes</button>
+
+<table id="tabla-clientes">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Teléfono</th>
+        <th>Correo</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<!-- ================= PROVEEDORES ================= -->
+
+<hr>
+<h2>PROVEEDORES</h2>
+
+<h3>Crear Proveedor</h3>
+<input type="text" id="nombreProveedor" placeholder="Nombre">
+<input type="text" id="empresaProveedor" placeholder="Empresa">
+<input type="text" id="telefonoProveedor" placeholder="Teléfono">
+<button onclick="crearProveedor()">Crear</button>
+
+<h3>Buscar Proveedor</h3>
+<input type="number" id="buscarProveedorId" placeholder="ID">
+<button onclick="buscarProveedor()">Buscar</button>
+<pre id="resultadoProveedor"></pre>
+
+<h3>Actualizar Proveedor</h3>
+<input type="number" id="updProveedorId" placeholder="ID">
+<input type="text" id="updNombreProveedor" placeholder="Nombre">
+<input type="text" id="updEmpresaProveedor" placeholder="Empresa">
+<input type="text" id="updTelefonoProveedor" placeholder="Teléfono">
+<button onclick="actualizarProveedor()">Actualizar</button>
+
+<h3>Eliminar Proveedor</h3>
+<input type="number" id="eliminarProveedorId" placeholder="ID">
+<button onclick="eliminarProveedor()">Eliminar</button>
+
+<h3>Lista de Proveedores</h3>
+<button onclick="cargarProveedores()">Cargar Proveedores</button>
+
+<table id="tabla-proveedores">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Empresa</th>
+        <th>Teléfono</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<!-- ================= PEDIDOS ================= -->
+
+<hr>
+<h2>PEDIDOS</h2>
+
+<h3>Crear Pedido</h3>
+<input type="text" id="fechaPedido" placeholder="2025-06-18">
+<input type="number" id="totalPedido" placeholder="Total">
+<button onclick="crearPedido()">Crear</button>
+
+<h3>Buscar Pedido</h3>
+<input type="number" id="buscarPedidoId" placeholder="ID">
+<button onclick="buscarPedido()">Buscar</button>
+<pre id="resultadoPedido"></pre>
+
+<h3>Actualizar Pedido</h3>
+<input type="number" id="updPedidoId" placeholder="ID">
+<input type="text" id="updFechaPedido" placeholder="Fecha">
+<input type="number" id="updTotalPedido" placeholder="Total">
+<button onclick="actualizarPedido()">Actualizar</button>
+
+<h3>Eliminar Pedido</h3>
+<input type="number" id="eliminarPedidoId" placeholder="ID">
+<button onclick="eliminarPedido()">Eliminar</button>
+
+<h3>Lista de Pedidos</h3>
+<button onclick="cargarPedidos()">Cargar Pedidos</button>
+
+<table id="tabla-pedidos">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Fecha</th>
+        <th>Total</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="app.js"></script>
+
+</body>
+</html>
